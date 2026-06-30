@@ -1,0 +1,21 @@
+{
+  // Video Editing Suite — OpenCode Configuration
+  // Sub-projects: youtube_videos_editor, capcut-videos-editor
+
+  "skills": {
+    "youtube_videos_editor": {
+      "description": "Full video production pipeline: download, AI subtitles, bilingual subs, narration, thumbnails",
+      "path": "D:\\video-editing\\youtube_videos_editor",
+      "autoLoad": false
+    },
+    "capcut_videos_editor": {
+      "description": "CapCut-like CLI: trim/split/merge/text/audio/speed/subtitle, FFmpeg backend",
+      "path": "D:\\video-editing\\capcut-videos-editor",
+      "autoLoad": false
+    }
+  },
+
+  "agent": {
+    "defaultMode": "controlled-auto-loop"
+  }
+}
